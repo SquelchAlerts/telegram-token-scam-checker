@@ -15,7 +15,7 @@ Send a token's contract address to the bot in Telegram and get the red flags bac
 Ethereum, Base, BNB Chain, Solana
 
 ## How to use it
-1. Open [@SquelchCheckBot](https://t.me/SquelchCheckBot?start=github) and send `/check` followed by the contract address, for example `/check 0x1234...abcd`.
+1. Open [@SquelchCheckBot](https://t.me/SquelchCheckBot?start=github) and paste the contract address. In a group, type `/check` and the address, for example `/check 0x1234...abcd`.
 2. Or use it inside any chat: type `@SquelchCheckBot PEPE` and pick the token. Scammers reuse popular tickers, so check the liquidity and address in each row. Picking a token posts the result for everyone in that chat.
 
 ## Where the data comes from
