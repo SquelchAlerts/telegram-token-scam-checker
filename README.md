@@ -1,6 +1,6 @@
 # Squelch Check: free Telegram token scam checker
 
-Paste a token's contract address into Telegram and get the red flags back in one message. Free, no signup, no wallet connection.
+Send a token's contract address to the bot in Telegram and get the red flags back in one message. Free, no signup, no wallet connection.
 
 **Open it:** [@SquelchCheckBot](https://t.me/SquelchCheckBot?start=github) · **Web page:** [squelchalerts.com/check](https://squelchalerts.com/check?ref=github)
 
@@ -15,7 +15,7 @@ Paste a token's contract address into Telegram and get the red flags back in one
 Ethereum, Base, BNB Chain, Solana
 
 ## How to use it
-1. Open [@SquelchCheckBot](https://t.me/SquelchCheckBot?start=github) and paste a contract address.
+1. Open [@SquelchCheckBot](https://t.me/SquelchCheckBot?start=github) and send `/check` followed by the contract address, for example `/check 0x1234...abcd`.
 2. Or use it inside any chat: type `@SquelchCheckBot PEPE` and pick the token. Scammers reuse popular tickers, so check the liquidity and address in each row. Picking a token posts the result for everyone in that chat.
 
 ## Where the data comes from
